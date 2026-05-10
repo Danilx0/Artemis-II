@@ -1,0 +1,456 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Public Sans', Verdana, Geneva, Tahoma, sans-serif;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hea_001 {
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 30px 20px 20px 20px;
+  background-color: #000;
+  align-items: center;
+}
+
+.hea_002 {
+  max-width: 100%;
+  width: 100%;
+  height: 160px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: #fff;
+  background-color: #0b3d91;
+  align-items: center;
+  justify-content: center;
+}
+
+.hea_002 h1 {
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.hea_002 h5 {
+  font-size: 12px;
+  font-weight: 200;
+}
+
+.hea_timer {
+  display: flex;
+  flex-direction: column;
+}
+
+.hea_timer ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+}
+
+.hea_timer li {
+  position: relative;
+  text-align: center;
+}
+
+.hea_timer li::after {
+  content: ' :';
+  position: absolute;
+  font-size: 36px;
+  font-weight: 400;
+  top: -2px;
+  right: -15px;
+}
+
+.hea_timer li:nth-child(4)::after {
+  content: ' ';
+}
+
+.hea_timer h4 {
+  font-size: 36px;
+  font-weight: 400;
+}
+
+span {
+  color: #808080;
+  font-size: 12px;
+  font-weight: 200;
+}
+
+.hea_img {
+  width: 324px;
+}
+
+.hea_img img {
+  top: 10px;
+  position: absolute;
+}
+
+header nav ul {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  gap: 39px;
+  list-style: none;
+}
+
+header nav ul li a {
+  display: block;
+  color: #fff;
+  padding-bottom: 10px;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  text-decoration: none;
+  border-bottom: solid 3px transparent;
+}
+
+header nav ul li a:hover {
+  border-bottom: solid 3px #f64138;
+}
+
+.Search {
+  position: relative;
+}
+
+.Search input {
+  display: flex;
+  width: 259px;
+  min-width: 120px;
+  height: 40px;
+  align-items: center;
+  padding: 0px 20px;
+  border-radius: 20px;
+}
+
+.Search button {
+  position: absolute;
+  top: 15px;
+  right: 10px;
+  background-color: transparent;
+  border: none;
+}
+/* Fim Haeder */
+
+/* Banner */
+#banner {
+  background-color: #000;
+  background-image: url('../img/crew.png');
+  width: 100%;
+  height: 540px;
+  background-size: cover;
+  font-size: 20px;
+}
+
+#banner div {
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  justify-content: end;
+  height: 100%;
+  max-width: 610px;
+  padding: 0px 0px 36px 72px;
+  box-sizing: border-box;
+  gap: 10px;
+}
+
+#banner h1 {
+  margin: 20px 0;
+  font-size: 40px;
+}
+
+#banner p {
+  font-size: 18px;
+}
+
+/* Fim Banner */
+
+/* Spaceship Aba */
+
+#space_aba div {
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  background-color: #fff;
+  border-bottom: 4px solid #7b7b7b;
+  gap: 70px;
+  padding: 18px 60px;
+}
+
+#space_aba div ul {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  gap: 39px;
+  text-decoration: none;
+  list-style: none;
+}
+
+#space_aba div ul li a {
+  display: block;
+  color: #000;
+  padding-bottom: 10px;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  text-decoration: none;
+}
+
+#space_aba div ul li a:hover {
+  font-size: 22px;
+  font-weight: bolder;
+}
+
+#space_inf {
+  display: flex;
+  justify-content: space-between;
+  background-color: #fff;
+  background-image: url(../img/Rectangle\ 4.png);
+  width: 100%;
+  height: 436px;
+  background-repeat: no-repeat;
+  background-position: right;
+  box-sizing: border-box;
+}
+
+#space_inf div {
+  display: flex;
+  flex-direction: column;
+  color: #000;
+  height: 100%;
+  max-width: 610px;
+  padding: 0px 0px 36px 72px;
+  box-sizing: border-box;
+  gap: 10px;
+}
+
+#space_inf h1 {
+  margin: 20px 0;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: normal;
+}
+
+#space_inf h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+#space_inf p {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+#space_inf h3 {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+/* Fim Spaceship Aba */
+
+/* Tripulação */
+
+#tripulacao {
+  background-color: #1b1b1b;
+  width: 100%;
+  height: 510px;
+  background-size: cover;
+  font-size: 20px;
+}
+
+.trip_tittle {
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  max-width: 1010px;
+  padding: 0px 0px 36px 72px;
+  box-sizing: border-box;
+  gap: 10px;
+}
+
+.trip_tittle h1 {
+  margin: 20px 0;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.trip_tittle p {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.trip {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 0px 72px 36px 72px;
+  color: #fff;
+  box-sizing: border-box;
+}
+
+.trip img {
+  width: 310px;
+  height: 230px;
+}
+
+.trip h2 {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.trip p {
+  margin: 10px 0;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.trip b {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* Fim Tripulação */
+
+/* Mission */
+
+#mission {
+  background-color: #000;
+  background-image: url('../img/moon.png');
+  width: 100%;
+  height: 600px;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+#mission div {
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  height: 100%;
+  max-width: 1440px;
+  padding: 36px 310px 36px 470px;
+  box-sizing: border-box;
+}
+
+#mission h1 {
+  margin: 20px 0;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: normal;
+}
+
+#mission p {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+/* Fim Mission */
+
+/* Footer */
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  padding: 26px 32px;
+  background-color: #000;
+  background-image: url(../img/earth.png);
+  width: 100%;
+  height: 580px;
+  background-repeat: no-repeat;
+  background-position: right;
+  box-sizing: border-box;
+}
+
+footer img {
+  width: 98px;
+}
+
+.foo_inf {
+  width: 525px;
+  height: 220px;
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  justify-content: end;
+  padding: 0px 45px 0px 26px;
+  box-sizing: border-box;
+  gap: 20px;
+}
+
+.foo_inf h1 {
+  margin: 20px 0;
+  font-size: 32px;
+  font-weight: 800;
+}
+
+.foo_inf p {
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.foo_inf h3 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+footer form {
+  display: inline-flex;
+  padding: 20px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  background-color: hsla(0, 0%, 100%, 0.801);
+  border-radius: 12px;
+}
+
+.foo_inp {
+  display: flex;
+  flex-direction: column;
+  height: 70px;
+  justify-content: space-between;
+}
+
+.foo_inp input,
+textarea {
+  display: flex;
+  width: 272px;
+  height: 40px;
+  align-items: center;
+  padding: 0px 20px;
+  border-radius: 8px;
+  border: none;
+  box-sizing: border-box;
+}
+
+textarea {
+  height: 110px;
+  padding: 5px 20px;
+  margin: 10px 0 0 0;
+}
+
+.btt_sub {
+  width: 272px;
+  height: 40px;
+  background-color: #fc3d21;
+  border: 1px solid #2c2c2c;
+  border-radius: 8px;
+}
+/* Fim do footer */
