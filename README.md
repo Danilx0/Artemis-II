@@ -1,6 +1,6 @@
-# PROVA DE PROGRAMAÇÃO WEB
+# PROVA DE PROGRAMAÇÃO FRONT END
 
-O projeto foi feito para entrega da prova de programação web
+O projeto foi feito para entrega da prova de programação front-end
 onde o desafio era espeelhar uma imagem do fimga e transformar
 em 
 
